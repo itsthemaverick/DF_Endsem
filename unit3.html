@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f8fc" id="metaThemeColor" />
+  <title>Unit III: Blockchain & DeFi | Digital Finance (SPPU)</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">DF</span>
+        <span>Digital Finance <small style="font-weight:500;color:var(--text-muted)">SPPU</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="">Home</a>
+<a href="unit1.html" class="">Unit I</a>
+<a href="unit2.html" class="">Unit II</a>
+<a href="unit3.html" class="active">Unit III</a>
+<a href="unit4.html" class="">Unit IV</a>
+<a href="pyq.html" class="">PYQ & Quiz</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="btn-icon" title="Toggle Dark/Light Mode" aria-label="Toggle Theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+<section class="hero" style="grid-template-columns:1fr">
+  <div>
+    <span class="hero-tag">Unit III &bull; 08 Hours &bull; PYQ Q3 (Digital Assets) &amp; Q4c (Blockchain)</span>
+    <h1>Blockchain, Cryptocurrencies &amp; Decentralized Finance (DeFi)</h1>
+    <p>Cryptographic immutability, self-executing smart contracts, cryptocurrencies vs. CBDCs, and global financial settlement disruption.</p>
+    <div class="pill-row">
+      <span class="pill">Distributed Ledger &amp; SHA-256</span>
+      <span class="pill">Smart Contracts &amp; DeFi</span>
+      <span class="pill">Bitcoin &bull; Ethereum &bull; NFTs</span>
+      <span class="pill">CBDCs</span>
+      <span class="pill">Case Study: The Sand Dollar</span>
+    </div>
+  </div>
+</section>
+
+<!-- 1. Interactive Blockchain Tamper Demo -->
+<div class="section-head">
+  <h2>1. Interactive Blockchain Immutability Simulator <span class="section-badge">Try Tampering Block #2!</span></h2>
+</div>
+
+<div class="card">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.75rem">
+    <p id="chainStatus" style="font-weight:700;font-size:0.92rem;color:var(--emerald)">✅ CHAIN VALID!</p>
+    <button id="resetChainBtn" class="btn-outline" style="padding:0.35rem 0.75rem;font-size:0.8rem">Reset Valid Chain</button>
+  </div>
+
+  <div class="chain-grid">
+    <div class="block-card">
+      <strong style="color:var(--primary)">Block #1 (Genesis)</strong>
+      <div style="font-size:0.82rem;margin-top:0.5rem">Data: <strong>Genesis Block (₹0)</strong></div>
+      <div style="font-size:0.78rem;color:var(--text-muted);margin-top:0.4rem">Prev Hash:<span class="hash-pill">000000000000</span></div>
+      <div style="font-size:0.78rem;color:var(--text-muted);margin-top:0.4rem">Hash:<span id="b1Hash" class="hash-pill"></span></div>
+    </div>
+
+    <div class="block-card" id="block2Card">
+      <strong style="color:var(--violet)">Block #2 (Editable)</strong>
+      <div style="font-size:0.82rem;margin-top:0.5rem">
+        <label for="bcData2">Txn Data:</label>
+        <input id="bcData2" type="text" value="A -> B : ₹5,000" style="width:100%;margin-top:0.25rem;padding:0.35rem 0.5rem;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-weight:600;font-size:0.82rem"/>
+      </div>
+      <div style="font-size:0.78rem;color:var(--text-muted);margin-top:0.4rem">Prev Hash:<span id="b2Prev" class="hash-pill"></span></div>
+      <div style="font-size:0.78rem;color:var(--text-muted);margin-top:0.4rem">Hash:<span id="b2Hash" class="hash-pill"></span></div>
+    </div>
+
+    <div class="block-card" id="block3Card">
+      <strong style="color:var(--emerald)">Block #3</strong>
+      <div style="font-size:0.82rem;margin-top:0.5rem">Data: <strong>B -> C : ₹2,500</strong></div>
+      <div style="font-size:0.78rem;color:var(--text-muted);margin-top:0.4rem">Expected Prev Hash:<span id="b3Prev" class="hash-pill"></span></div>
+      <div style="font-size:0.78rem;color:var(--text-muted);margin-top:0.4rem">Hash:<span id="b3Hash" class="hash-pill"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- 2. Cryptography, Smart Contracts & DeFi Flow -->
+<div class="section-head">
+  <h2>2. Smart Contracts &amp; DeFi Architecture <span class="section-badge">PYQ Q1(iv) + Q4c</span></h2>
+</div>
+
+<div class="diagram-box">
+  <div class="swipe-hint">↔ Swipe diagram to view full flow</div>
+  <svg class="motion-svg wide-svg" viewBox="0 0 920 200" xmlns="http://www.w3.org/2000/svg">
+    <path d="M180,100 L260,100" stroke="#7c3aed" stroke-width="3" class="flow-line"/>
+    <path d="M440,100 L520,100" stroke="#2563eb" stroke-width="3" class="flow-line"/>
+    <path d="M685,100 L745,52" stroke="#10b981" stroke-width="2.5" class="flow-line"/>
+    <path d="M685,100 L745,148" stroke="#f59e0b" stroke-width="2.5" class="flow-line"/>
+    <circle r="4.5" fill="#7c3aed"><animateMotion dur="1.8s" repeatCount="indefinite" path="M180,100 L685,100"/></circle>
+
+    <rect x="20" y="55" width="160" height="90" rx="12" fill="var(--svg-node)" stroke="#7c3aed" stroke-width="2"/>
+    <text x="100" y="84" text-anchor="middle" fill="var(--text)" font-size="11.5" font-weight="800">1. Trigger Event</text>
+    <text x="100" y="103" text-anchor="middle" fill="var(--text-muted)" font-size="10">Signed with Private Key</text>
+    <text x="100" y="120" text-anchor="middle" fill="var(--text-muted)" font-size="10">e.g. Collateral Locked</text>
+
+    <rect x="260" y="45" width="180" height="110" rx="14" fill="#7c3aed"/>
+    <text x="350" y="75" text-anchor="middle" fill="#fff" font-size="12" font-weight="800">2. SMART CONTRACT</text>
+    <text x="350" y="96" text-anchor="middle" fill="#ede9fe" font-size="10.5">Self-Executing Code</text>
+    <text x="350" y="115" text-anchor="middle" fill="#ede9fe" font-size="10">IF (Condition == True)</text>
+    <text x="350" y="132" text-anchor="middle" fill="#ede9fe" font-size="10">THEN Release Funds</text>
+
+    <rect x="520" y="55" width="165" height="90" rx="12" fill="var(--svg-node)" stroke="#2563eb" stroke-width="2"/>
+    <text x="602" y="84" text-anchor="middle" fill="var(--text)" font-size="11.5" font-weight="800">3. Consensus Nodes</text>
+    <text x="602" y="103" text-anchor="middle" fill="var(--text-muted)" font-size="10">PoW / PoS Validation</text>
+    <text x="602" y="120" text-anchor="middle" fill="var(--text-muted)" font-size="10">Zero Middlemen</text>
+
+    <rect x="745" y="25" width="155" height="54" rx="10" fill="var(--svg-node)" stroke="#10b981" stroke-width="2"/>
+    <text x="822" y="49" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="800">DeFi Lending / DEX</text>
+    <text x="822" y="65" text-anchor="middle" fill="var(--text-muted)" font-size="9.5">Aave, Uniswap, Compound</text>
+
+    <rect x="745" y="121" width="155" height="54" rx="10" fill="var(--svg-node)" stroke="#f59e0b" stroke-width="2"/>
+    <text x="822" y="145" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="800">Instant Settlement</text>
+    <text x="822" y="161" text-anchor="middle" fill="var(--text-muted)" font-size="9.5">T+0 Cross-Border Txns</text>
+  </svg>
+  <div class="diagram-caption">Core Crypto Tools: SHA-256 Hashing &bull; Asymmetric Public/Private Keys &bull; Merkle Trees &bull; Consensus (PoW/PoS)</div>
+</div>
+
+<!-- 3. Digital Assets Taxonomy (Directly answers PYQ Q3) -->
+<div class="section-head">
+  <h2>3. Cryptocurrencies &amp; Emerging Digital Assets <span class="section-badge">PYQ Q3 (10 Marks)</span></h2>
+</div>
+
+<div class="grid-3">
+  <div class="card">
+    <h3>Cryptocurrencies</h3>
+    <ul class="compact-list">
+      <li><strong>Bitcoin (2009):</strong> First decentralized P2P digital currency; fixed 21M supply; Proof-of-Work; "Digital Gold".</li>
+      <li><strong>Ethereum (2015):</strong> Programmable blockchain supporting Smart Contracts, dApps, and Proof-of-Stake.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Stablecoins &amp; CBDCs</h3>
+    <ul class="compact-list">
+      <li><strong>Stablecoins:</strong> Pegged 1:1 to fiat/assets (USDT, USDC) to avoid crypto volatility.</li>
+      <li><strong>CBDCs:</strong> Sovereign digital currency issued by a Central Bank (e.g., <strong>RBI e₹ Digital Rupee</strong>, Bahamas Sand Dollar).</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>NFTs &amp; Tokenized RWA</h3>
+    <ul class="compact-list">
+      <li><strong>NFTs:</strong> Non-Fungible Tokens proving unique digital ownership (art, certificates, gaming).</li>
+      <li><strong>Tokenized Assets (RWA):</strong> Fractional on-chain ownership of real estate, bonds, gold, or stocks.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 4. Case Study: The Sand Dollar -->
+<div class="section-head">
+  <h2>4. Case Study: The Sand Dollar (Bahamas' CBDC) <span class="section-badge">World's First Retail CBDC</span></h2>
+</div>
+
+<section class="case-study">
+  <h3>Central Bank of The Bahamas (Launched October 2020)</h3>
+  <div class="stat-strip">
+    <div class="stat-box"><div class="stat-val">1 : 1</div><div class="stat-lbl">Pegged to BSD (= USD)</div></div>
+    <div class="stat-box"><div class="stat-val">~700</div><div class="stat-lbl">Islands Connected</div></div>
+    <div class="stat-box"><div class="stat-val">2-Tier</div><div class="stat-lbl">CBoB &rarr; AFIs &rarr; Users</div></div>
+    <div class="stat-box"><div class="stat-val">Offline</div><div class="stat-lbl">Hurricane-Resilient Pay</div></div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <h3>Why Bahamas Built It</h3>
+      <ul class="compact-list">
+        <li><strong>Geographic Exclusion:</strong> Sparse population (~400K) across hundreds of islands made physical bank branches unprofitable.</li>
+        <li><strong>Disaster Resilience:</strong> After Hurricane Dorian, digital wallets with <strong>offline payment support</strong> keep commerce alive during outages.</li>
+        <li><strong>AML / Financial Inclusion:</strong> Cuts cash-handling costs and reduces money laundering.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Two-Tier Architecture &amp; Tiered KYC</h3>
+      <ul class="compact-list">
+        <li><strong>Tier 1 (Central Bank):</strong> Mints/burns Sand Dollars &amp; maintains core ledger.</li>
+        <li><strong>Tier 2 (AFIs):</strong> Authorized Financial Institutions onboard users &amp; run KYC/AML.</li>
+        <li><strong>Wallet Limits:</strong> <strong>Tier I</strong> (basic ID, low holding limit for instant inclusion) &bull; <strong>Tier II</strong> (full KYC, linked to bank account, higher limits).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="page-nav">
+  <a href="unit2.html" class="btn-outline">&larr; Unit II</a>
+  <a href="unit4.html" class="btn-primary">Next: Unit IV (AI &amp; ML in Finance) &rarr;</a>
+</div>
+
+  </main>
+
+  <footer>
+    OEL-220B-AID / OE-202-DF: Digital Finance &bull; SPPU Second Year (2024 Pattern, NEP) &bull; Visual Study Hub
+  </footer>
+  <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+    <a href="index.html" class=""><span class="nav-ico">🏠</span><span>Home</span></a>
+    <a href="unit1.html" class=""><span class="nav-ico">📊</span><span>Unit 1</span></a>
+    <a href="unit2.html" class=""><span class="nav-ico">💳</span><span>Unit 2</span></a>
+    <a href="unit3.html" class="active"><span class="nav-ico">⛓️</span><span>Unit 3</span></a>
+    <a href="unit4.html" class=""><span class="nav-ico">🤖</span><span>Unit 4</span></a>
+    <a href="pyq.html" class=""><span class="nav-ico">📝</span><span>PYQ</span></a>
+  </nav>
+  <script src="assets/app.js"></script>
+</body>
+</html>
