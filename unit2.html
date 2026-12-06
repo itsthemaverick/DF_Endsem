@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f8fc" id="metaThemeColor" />
+  <title>Unit II: Payments & Digital Banking | Digital Finance (SPPU)</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">DF</span>
+        <span>Digital Finance <small style="font-weight:500;color:var(--text-muted)">SPPU</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="">Home</a>
+<a href="unit1.html" class="">Unit I</a>
+<a href="unit2.html" class="active">Unit II</a>
+<a href="unit3.html" class="">Unit III</a>
+<a href="unit4.html" class="">Unit IV</a>
+<a href="pyq.html" class="">PYQ & Quiz</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="btn-icon" title="Toggle Dark/Light Mode" aria-label="Toggle Theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+<section class="hero" style="grid-template-columns:1fr">
+  <div>
+    <span class="hero-tag">Unit II &bull; 07 Hours &bull; PYQ Q2 OR (10m) &amp; Q4b (NBFCs)</span>
+    <h1>Digital Payment Systems &amp; Digital Banking Transformation</h1>
+    <p>From batch-based ECS to instant UPI rails, FinTech disruption across NBFCs &amp; insurance, RBI regulatory guardrails, and the rise of Neo-Banks.</p>
+    <div class="pill-row">
+      <span class="pill">ECS &bull; RTGS &bull; NEFT &bull; IMPS &bull; UPI</span>
+      <span class="pill">P2P Lending &amp; Challenger Banks</span>
+      <span class="pill">RBI Guidelines &amp; Risks</span>
+      <span class="pill">Neo-Banks</span>
+      <span class="pill">Case Study: UPI India</span>
+    </div>
+  </div>
+</section>
+
+<!-- 1. Interactive Payment Systems Explorer -->
+<div class="section-head">
+  <h2>1. Digital Payment Ecosystem Explorer <span class="section-badge">Interactive Rail Switcher</span></h2>
+</div>
+
+<div class="card" data-tab-group>
+  <div class="tab-bar">
+    <button class="tab-btn active" data-tab="rtgs">RTGS</button>
+    <button class="tab-btn" data-tab="neft">NEFT</button>
+    <button class="tab-btn" data-tab="imps">IMPS</button>
+    <button class="tab-btn" data-tab="upi">UPI</button>
+    <button class="tab-btn" data-tab="ecs">ECS / NACH</button>
+    <button class="tab-btn" data-tab="wallets">Wallets &amp; NFC</button>
+  </div>
+
+  <div class="tab-panel active" data-panel="rtgs">
+    <div class="grid-2">
+      <div>
+        <h3>RTGS — Real Time Gross Settlement</h3>
+        <ul class="compact-list">
+          <li><strong>Operator:</strong> Reserve Bank of India (RBI).</li>
+          <li><strong>Settlement:</strong> Individual (Gross), Real-Time, Irrevocable.</li>
+          <li><strong>Limits:</strong> Minimum <strong>₹2 Lakh</strong>; No upper cap (High-value transfers).</li>
+          <li><strong>Availability:</strong> 24&times;7&times;365 (since Dec 2020).</li>
+        </ul>
+      </div>
+      <div class="diagram-box" style="margin:0">
+        <svg class="motion-svg" viewBox="0 0 420 120">
+          <path d="M95,60 L175,60" stroke="#2563eb" stroke-width="3" class="flow-line"/>
+          <path d="M255,60 L330,60" stroke="#10b981" stroke-width="3" class="flow-line"/>
+          <circle r="5" fill="#2563eb"><animateMotion dur="1.2s" repeatCount="indefinite" path="M95,60 L330,60"/></circle>
+          <rect x="10" y="34" width="85" height="52" rx="10" fill="var(--svg-node)" stroke="#2563eb" stroke-width="2"/>
+          <text x="52" y="64" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="800">Sender Bank</text>
+          <rect x="175" y="30" width="80" height="60" rx="12" fill="#2563eb"/>
+          <text x="215" y="57" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">RBI RTGS</text>
+          <text x="215" y="73" text-anchor="middle" fill="#dbeafe" font-size="9.5">Gross 1-to-1</text>
+          <rect x="330" y="34" width="80" height="52" rx="10" fill="var(--svg-node)" stroke="#10b981" stroke-width="2"/>
+          <text x="370" y="64" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="800">Receiver</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-panel" data-panel="neft">
+    <div class="grid-2">
+      <div>
+        <h3>NEFT — National Electronic Funds Transfer</h3>
+        <ul class="compact-list">
+          <li><strong>Operator:</strong> Reserve Bank of India (RBI).</li>
+          <li><strong>Settlement:</strong> <strong>Deferred Net Settlement (DNS)</strong> in 48 half-hourly batches daily.</li>
+          <li><strong>Limits:</strong> Minimum ₹1; No RBI upper limit.</li>
+          <li><strong>Availability:</strong> 24&times;7&times;365; ideal for retail &amp; business bank transfers.</li>
+        </ul>
+      </div>
+      <div class="diagram-box" style="margin:0">
+        <svg class="motion-svg" viewBox="0 0 420 120">
+          <path d="M95,60 L165,60" stroke="#7c3aed" stroke-width="3" class="flow-line-slow"/>
+          <path d="M260,60 L330,60" stroke="#7c3aed" stroke-width="3" class="flow-line-slow"/>
+          <rect x="10" y="34" width="85" height="52" rx="10" fill="var(--svg-node)" stroke="#7c3aed" stroke-width="2"/>
+          <text x="52" y="64" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="800">Txns Queue</text>
+          <rect x="165" y="28" width="95" height="64" rx="12" fill="#7c3aed"/>
+          <text x="212" y="56" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">30-Min Batch</text>
+          <text x="212" y="72" text-anchor="middle" fill="#ede9fe" font-size="9.5">Net Settlement</text>
+          <rect x="330" y="34" width="80" height="52" rx="10" fill="var(--svg-node)" stroke="#10b981" stroke-width="2"/>
+          <text x="370" y="64" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="800">Credited</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-panel" data-panel="imps">
+    <div class="grid-2">
+      <div>
+        <h3>IMPS — Immediate Payment Service</h3>
+        <ul class="compact-list">
+          <li><strong>Operator:</strong> NPCI (National Payments Corporation of India).</li>
+          <li><strong>Settlement:</strong> Instant, Real-Time interbank electronic fund transfer.</li>
+          <li><strong>Limits:</strong> Up to <strong>₹5 Lakh</strong> per transaction.</li>
+          <li><strong>Channels:</strong> Mobile banking, Internet banking, SMS, ATM (uses MMID/IFSC).</li>
+        </ul>
+      </div>
+      <div class="diagram-box" style="margin:0">
+        <svg class="motion-svg" viewBox="0 0 420 120">
+          <path d="M95,60 L330,60" stroke="#0ea5e9" stroke-width="3" class="flow-line"/>
+          <circle r="5" fill="#0ea5e9"><animateMotion dur="0.9s" repeatCount="indefinite" path="M95,60 L330,60"/></circle>
+          <rect x="10" y="34" width="85" height="52" rx="10" fill="var(--svg-node)" stroke="#0ea5e9" stroke-width="2"/>
+          <text x="52" y="64" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="800">Mobile/Web</text>
+          <rect x="165" y="30" width="90" height="60" rx="12" fill="#0ea5e9"/>
+          <text x="210" y="57" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">NPCI IMPS</text>
+          <text x="210" y="73" text-anchor="middle" fill="#e0f2fe" font-size="9.5">Instant &le;₹5L</text>
+          <rect x="330" y="34" width="80" height="52" rx="10" fill="var(--svg-node)" stroke="#10b981" stroke-width="2"/>
+          <text x="370" y="64" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="800">Instant Credit</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-panel" data-panel="upi">
+    <div class="grid-2">
+      <div>
+        <h3>UPI — Unified Payments Interface</h3>
+        <ul class="compact-list">
+          <li><strong>Operator:</strong> NPCI (built atop IMPS infrastructure, launched 2016).</li>
+          <li><strong>Key Innovation:</strong> Single <strong>VPA (Virtual Payment Address, e.g., name@upi)</strong> — no account/IFSC sharing needed.</li>
+          <li><strong>Features:</strong> QR P2M, P2P, AutoPay, UPI Lite (offline small txns), Credit Line on UPI.</li>
+          <li><strong>Limits:</strong> ₹1 Lakh standard (up to ₹5 Lakh for tax, hospitals, education, IPOs).</li>
+        </ul>
+      </div>
+      <div class="diagram-box" style="margin:0">
+        <svg class="motion-svg" viewBox="0 0 420 120">
+          <path d="M90,60 L330,60" stroke="#10b981" stroke-width="3.5" class="flow-line"/>
+          <circle r="5.5" fill="#10b981"><animateMotion dur="0.8s" repeatCount="indefinite" path="M90,60 L330,60"/></circle>
+          <rect x="10" y="34" width="82" height="52" rx="10" fill="var(--svg-node)" stroke="#10b981" stroke-width="2"/>
+          <text x="51" y="58" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="800">Scan QR</text>
+          <text x="51" y="72" text-anchor="middle" fill="var(--text-muted)" font-size="9.5">UPI PIN</text>
+          <rect x="160" y="30" width="100" height="60" rx="12" fill="#10b981"/>
+          <text x="210" y="57" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">NPCI Switch</text>
+          <text x="210" y="73" text-anchor="middle" fill="#d1fae5" font-size="9.5">VPA Routing</text>
+          <rect x="330" y="34" width="80" height="52" rx="10" fill="var(--svg-node)" stroke="#2563eb" stroke-width="2"/>
+          <text x="370" y="64" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="800">Merchant</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-panel" data-panel="ecs">
+    <h3>ECS (Electronic Clearing Service) &amp; NACH</h3>
+    <ul class="compact-list">
+      <li><strong>Purpose:</strong> Bulk, repetitive, periodic payments — <strong>ECS Credit</strong> (salaries, dividends, pensions) &amp; <strong>ECS Debit</strong> (EMIs, SIPs, utility bills).</li>
+      <li><strong>Modern Successor:</strong> Upgraded to <strong>NACH</strong> (National Automated Clearing House) by NPCI for centralized, faster e-Mandate clearing.</li>
+    </ul>
+  </div>
+
+  <div class="tab-panel" data-panel="wallets">
+    <h3>Mobile Wallets (PPIs) &amp; Contactless Payments</h3>
+    <ul class="compact-list">
+      <li><strong>Mobile Wallets (PPIs):</strong> Prepaid instruments (Paytm, Amazon Pay, PhonePe Wallet) — Closed, Semi-Closed, or Full-KYC interoperable via UPI.</li>
+      <li><strong>Contactless Payments:</strong> NFC (Near Field Communication) Tap-and-Pay cards/phones (up to ₹5,000 without PIN in India), RFID FASTag for tolls.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Quick Comparison Table -->
+<div class="table-wrap" style="margin-top:1.15rem">
+  <table>
+    <thead>
+      <tr><th>System</th><th>Operator</th><th>Settlement</th><th>Min / Max Limit</th><th>Availability</th><th>Best Use Case</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>ECS / NACH</strong></td><td>RBI / NPCI</td><td>Batch Clearing</td><td>No fixed limit</td><td>Clearing cycles</td><td>Salaries, EMIs, SIPs</td></tr>
+      <tr><td><strong>RTGS</strong></td><td>RBI</td><td>Real-Time Gross</td><td>₹2L / No Cap</td><td>24&times;7&times;365</td><td>High-value corporate/property</td></tr>
+      <tr><td><strong>NEFT</strong></td><td>RBI</td><td>Half-Hourly Batches</td><td>₹1 / No Cap</td><td>24&times;7&times;365</td><td>Standard bank transfers</td></tr>
+      <tr><td><strong>IMPS</strong></td><td>NPCI</td><td>Instant Real-Time</td><td>₹1 / ₹5 Lakh</td><td>24&times;7&times;365</td><td>Urgent mid-size transfers</td></tr>
+      <tr><td><strong>UPI</strong></td><td>NPCI</td><td>Instant (VPA/QR)</td><td>₹1 / ₹1L (₹5L spec)</td><td>24&times;7&times;365</td><td>Everyday P2P &amp; Merchant QR</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- 2. FinTech Disruption, NBFCs & Neo-Banks -->
+<div class="section-head">
+  <h2>2. FinTech Disruption, RBI Guidelines &amp; Future Banking <span class="section-badge">PYQ Q4b Hotspot</span></h2>
+</div>
+
+<div class="grid-3">
+  <div class="card">
+    <h3>FinTech Across Sectors</h3>
+    <ul class="compact-list">
+      <li><strong>NBFCs:</strong> Instant digital lending, e-KYC, Account Aggregator cash-flow loans, automated EMI collection.</li>
+      <li><strong>P2P Lending:</strong> Direct borrower-to-lender matching (RBI-regulated NBFC-P2P, e.g., Faircent).</li>
+      <li><strong>InsurTech:</strong> Bite-sized micro-insurance, AI claim assessment.</li>
+      <li><strong>Audit &amp; RegTech:</strong> Real-time transaction monitoring &amp; automated GST/AML audits.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Traditional vs. Challenger vs. Neo-Bank</h3>
+    <ul class="compact-list">
+      <li><strong>Traditional Banks:</strong> Physical branches + legacy core adapting via mobile apps &amp; API partnerships (SBI YONO, HDFC).</li>
+      <li><strong>Challenger Banks:</strong> New-age banks with their <em>own full banking license</em> (e.g., Monzo, Starling in UK).</li>
+      <li><strong>Neo-Banks:</strong> 100% digital, branchless front-end partnering with licensed banks in India (e.g., Jupiter, Fi, RazorpayX).</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>RBI Guidelines &amp; Payment Risks</h3>
+    <ul class="compact-list">
+      <li><strong>RBI Guardrails:</strong> Payment Aggregator (PA) licensing, Card Tokenization, 2FA (AFA), Digital Lending Guidelines (direct bank-to-borrower flow), Data Localization.</li>
+      <li><strong>Key Risks:</strong> Phishing/UPI collect scams, cyberattacks, third-party concentration risk, downtime &amp; data privacy breaches.</li>
+      <li><strong>Well-Functioning System:</strong> Safe, Fast, Interoperable, Inclusive, Low-Cost.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 3. Case Study: UPI in India -->
+<div class="section-head">
+  <h2>3. Case Study: Unified Payments Interface (UPI) in India <span class="section-badge">10 Years of UPI (2016–2026)</span></h2>
+</div>
+
+<section class="case-study">
+  <div class="stat-strip">
+    <div class="stat-box"><div class="stat-val">25.47B</div><div class="stat-lbl">Monthly Txns (Oct 2026)</div></div>
+    <div class="stat-box"><div class="stat-val">₹31.53L Cr</div><div class="stat-lbl">Monthly Value (Oct 2026)</div></div>
+    <div class="stat-box"><div class="stat-val">758</div><div class="stat-lbl">Live Banks on UPI</div></div>
+    <div class="stat-box"><div class="stat-val">55.49 Cr</div><div class="stat-lbl">Onboarded Users</div></div>
+  </div>
+
+  <div class="diagram-box">
+    <div class="swipe-hint">↔ Swipe diagram to view full flow</div>
+  <svg class="motion-svg wide-svg" viewBox="0 0 920 185" xmlns="http://www.w3.org/2000/svg">
+      <!-- Animated flow -->
+      <path d="M165,92 L245,92" stroke="#2563eb" stroke-width="3" class="flow-line"/>
+      <path d="M385,92 L465,92" stroke="#10b981" stroke-width="3" class="flow-line"/>
+      <path d="M605,92 L695,52" stroke="#7c3aed" stroke-width="2.5" class="flow-line"/>
+      <path d="M605,92 L695,132" stroke="#f59e0b" stroke-width="2.5" class="flow-line"/>
+      <circle r="4.5" fill="#10b981"><animateMotion dur="2s" repeatCount="indefinite" path="M165,92 L605,92"/></circle>
+
+      <rect x="20" y="54" width="145" height="76" rx="12" fill="var(--svg-node)" stroke="#2563eb" stroke-width="2"/>
+      <text x="92" y="84" text-anchor="middle" fill="var(--text)" font-size="11.5" font-weight="800">1. Payer App (TPAP)</text>
+      <text x="92" y="103" text-anchor="middle" fill="var(--text-muted)" font-size="10">GPay / PhonePe / BHIM</text>
+      <text x="92" y="117" text-anchor="middle" fill="var(--text-muted)" font-size="9.5">Enter VPA + UPI PIN</text>
+
+      <rect x="245" y="54" width="140" height="76" rx="12" fill="var(--svg-node)" stroke="#0ea5e9" stroke-width="2"/>
+      <text x="315" y="84" text-anchor="middle" fill="var(--text)" font-size="11.5" font-weight="800">2. PSP Bank</text>
+      <text x="315" y="103" text-anchor="middle" fill="var(--text-muted)" font-size="10">Authenticates App</text>
+      <text x="315" y="117" text-anchor="middle" fill="var(--text-muted)" font-size="9.5">Routes encrypted req</text>
+
+      <rect x="465" y="48" width="140" height="88" rx="14" fill="#10b981"/>
+      <text x="535" y="82" text-anchor="middle" fill="#fff" font-size="12" font-weight="800">3. NPCI UPI</text>
+      <text x="535" y="100" text-anchor="middle" fill="#d1fae5" font-size="10.5">Central Switch</text>
+      <text x="535" y="117" text-anchor="middle" fill="#d1fae5" font-size="9.5">VPA &rarr; A/C Mapping</text>
+
+      <rect x="695" y="22" width="185" height="58" rx="10" fill="var(--svg-node)" stroke="#7c3aed" stroke-width="2"/>
+      <text x="787" y="47" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="800">4a. Remitter Bank</text>
+      <text x="787" y="64" text-anchor="middle" fill="var(--text-muted)" font-size="10">Verifies PIN &amp; Debits ₹</text>
+
+      <rect x="695" y="104" width="185" height="58" rx="10" fill="var(--svg-node)" stroke="#f59e0b" stroke-width="2"/>
+      <text x="787" y="129" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="800">4b. Beneficiary Bank</text>
+      <text x="787" y="146" text-anchor="middle" fill="var(--text-muted)" font-size="10">Instant Credit + Alert</text>
+    </svg>
+    <div class="diagram-caption">UPI 4-Party Open Interoperable Architecture (Zero MDR for Merchants, 63% P2M Volume, 86% P2M &lt; ₹500)</div>
+  </div>
+</section>
+
+<div class="page-nav">
+  <a href="unit1.html" class="btn-outline">&larr; Unit I</a>
+  <a href="unit3.html" class="btn-primary">Next: Unit III (Blockchain &amp; DeFi) &rarr;</a>
+</div>
+
+  </main>
+
+  <footer>
+    OEL-220B-AID / OE-202-DF: Digital Finance &bull; SPPU Second Year (2024 Pattern, NEP) &bull; Visual Study Hub
+  </footer>
+  <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+    <a href="index.html" class=""><span class="nav-ico">🏠</span><span>Home</span></a>
+    <a href="unit1.html" class=""><span class="nav-ico">📊</span><span>Unit 1</span></a>
+    <a href="unit2.html" class="active"><span class="nav-ico">💳</span><span>Unit 2</span></a>
+    <a href="unit3.html" class=""><span class="nav-ico">⛓️</span><span>Unit 3</span></a>
+    <a href="unit4.html" class=""><span class="nav-ico">🤖</span><span>Unit 4</span></a>
+    <a href="pyq.html" class=""><span class="nav-ico">📝</span><span>PYQ</span></a>
+  </nav>
+  <script src="assets/app.js"></script>
+</body>
+</html>
