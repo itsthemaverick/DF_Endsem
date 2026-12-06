@@ -1,4 +1,4 @@
-﻿/* SPPU Digital Finance Study Hub - Mobile-First Visual Design System (v2) */
+/* SPPU Digital Finance Study Hub - Mobile-First Visual Design System (v2) */
 :root {
   --bg: #f6f8fc;
   --bg-elev: #ffffff;
@@ -449,3 +449,353 @@ svg.motion-svg.wide-svg {
 .float-anim { animation: floatY 3.6s ease-in-out infinite; }
 .pulse-dot { animation: blinkDot 1.6s ease-in-out infinite; }
 
+/* ---------------- HORIZONTAL SCROLLABLE TABS ON MOBILE ---------------- */
+.tab-bar {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.2rem;
+}
+
+.tab-bar::-webkit-scrollbar { display: none; }
+
+.tab-btn {
+  flex: 0 0 auto;
+  min-height: 44px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-muted);
+  font-weight: 700;
+  font-size: 0.84rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.tab-btn.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.28);
+}
+
+.tab-panel { display: none; animation: fadeIn 0.25s ease; }
+.tab-panel.active { display: block; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------- MOBILE-FRIENDLY TABLES ---------------- */
+.table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-elev);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+  min-width: 520px;
+}
+
+th, td {
+  padding: 0.68rem 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  background: var(--bg-soft);
+  font-weight: 700;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+/* Sticky first column for mobile horizontal scroll */
+th:first-child, td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: var(--bg-elev);
+  border-right: 1px solid var(--border);
+}
+
+th:first-child {
+  background: var(--bg-soft);
+  z-index: 3;
+}
+
+tr:last-child td { border-bottom: none; }
+
+/* ---------------- CASE STUDIES & STAT STRIPS (2-COL ON MOBILE) ---------------- */
+.case-study {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--emerald) 10%, var(--bg-elev)), color-mix(in srgb, var(--accent) 8%, var(--bg-elev)));
+  border: 1px solid color-mix(in srgb, var(--emerald) 35%, var(--border));
+  border-radius: 20px;
+  padding: 1.15rem;
+}
+
+.stat-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin: 0.9rem 0;
+}
+
+.stat-box {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.75rem 0.5rem;
+  text-align: center;
+}
+
+.stat-val {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--primary);
+  line-height: 1.2;
+}
+
+.stat-lbl {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
+  font-weight: 600;
+}
+
+/* ---------------- EXAM BOX, QUIZ & ACCORDIONS ---------------- */
+.exam-box {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--amber) 10%, var(--bg-elev)), var(--bg-elev));
+  border: 1px solid color-mix(in srgb, var(--amber) 40%, var(--border));
+  border-radius: var(--radius);
+  padding: 1.15rem;
+}
+
+.quiz-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.05rem;
+  margin-bottom: 0.9rem;
+}
+
+.quiz-opts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.55rem;
+  margin-top: 0.8rem;
+}
+
+.quiz-opt {
+  min-height: 46px;
+  text-align: left;
+  padding: 0.7rem 0.9rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: all 0.18s ease;
+}
+
+.quiz-opt:active { transform: scale(0.99); }
+.quiz-opt.correct { background: rgba(16, 185, 129, 0.18); border-color: var(--emerald); font-weight: 700; }
+.quiz-opt.wrong { background: rgba(244, 63, 94, 0.15); border-color: var(--rose); }
+
+.quiz-feedback {
+  margin-top: 0.65rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  display: none;
+}
+
+details.pyq-item {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 0.95rem 1.05rem;
+  margin-bottom: 0.8rem;
+}
+
+details.pyq-item summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.94rem;
+  min-height: 44px;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+details.pyq-item summary::-webkit-details-marker { display: none; }
+details.pyq-item[open] summary { margin-bottom: 0.75rem; color: var(--primary); }
+
+/* ---------------- PROGRESS CHECKLIST ---------------- */
+.check-item {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 46px;
+  padding: 0.6rem 0.8rem;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+
+.check-item input {
+  accent-color: var(--primary);
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.check-item.done { text-decoration: line-through; color: var(--text-muted); opacity: 0.75; }
+
+.progress-bar-wrap {
+  height: 10px;
+  background: var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 0.6rem 0 0.9rem;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--primary), var(--emerald));
+  transition: width 0.35s ease;
+}
+
+/* ---------------- BLOCKCHAIN SIMULATOR ---------------- */
+.block-card {
+  border: 2px solid var(--emerald);
+  border-radius: 14px;
+  padding: 0.95rem;
+  background: var(--bg-elev);
+  transition: all 0.25s ease;
+}
+
+.block-card.invalid {
+  border-color: var(--rose);
+  background: color-mix(in srgb, var(--rose) 8%, var(--bg-elev));
+}
+
+.hash-pill {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.74rem;
+  padding: 0.28rem 0.5rem;
+  border-radius: 6px;
+  background: var(--bg-soft);
+  color: var(--text);
+  display: block;
+  margin-top: 0.25rem;
+  word-break: break-all;
+}
+
+/* ---------------- TOUCH-FRIENDLY BUTTONS ---------------- */
+.btn-primary, .btn-outline {
+  min-height: 44px;
+  padding: 0.6rem 1.05rem;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn-primary:active, .btn-outline:active { transform: scale(0.97); }
+
+/* Page Nav Footer */
+.page-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-top: 2.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.page-nav a { width: 100%; }
+
+footer {
+  text-align: center;
+  padding: 1.25rem 1rem 1.75rem;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  border-top: 1px solid var(--border);
+}
+
+/* ================= TABLET BREAKPOINT (>= 640px) ================= */
+@media (min-width: 640px) {
+  .container { padding: 1.5rem 1.25rem 3rem; }
+  .hero { padding: 1.75rem; border-radius: 22px; }
+  .card { padding: 1.3rem; }
+  .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
+  .quiz-opts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .page-nav { flex-direction: row; justify-content: space-between; }
+  .page-nav a { width: auto; }
+  .tab-bar { flex-wrap: wrap; overflow-x: visible; }
+}
+
+/* ================= DESKTOP BREAKPOINT (>= 960px) ================= */
+@media (min-width: 960px) {
+  body { padding-bottom: 0; }
+  .mobile-bottom-nav { display: none; }
+  .nav-links { display: flex; }
+  .nav-inner { padding: 0.75rem 1.25rem; }
+  .container { padding: 2rem 1.25rem 4rem; }
+  .hero {
+    grid-template-columns: 1.25fr 1fr;
+    padding: 2.25rem;
+    gap: 2rem;
+  }
+  .section-head h2 { font-size: 1.4rem; }
+  .grid-3, .chain-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+  .grid-4, .stat-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.9rem; }
+  .stat-val { font-size: 1.35rem; }
+  .card-hover:hover { transform: translateY(-4px); border-color: var(--primary); }
+  .btn-icon:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .btn-primary:hover { opacity: 0.92; transform: translateY(-1px); }
+  .btn-outline:hover { border-color: var(--primary); color: var(--primary); }
+  .swipe-hint { display: none; }
+  svg.motion-svg.wide-svg { min-width: 0; }
+  th:first-child, td:first-child { position: static; border-right: none; }
+  table { min-width: 0; font-size: 0.88rem; }
+}
