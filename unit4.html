@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f8fc" id="metaThemeColor" />
+  <title>Unit IV: AI & ML in Finance | Digital Finance (SPPU)</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">DF</span>
+        <span>Digital Finance <small style="font-weight:500;color:var(--text-muted)">SPPU</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="">Home</a>
+<a href="unit1.html" class="">Unit I</a>
+<a href="unit2.html" class="">Unit II</a>
+<a href="unit3.html" class="">Unit III</a>
+<a href="unit4.html" class="active">Unit IV</a>
+<a href="pyq.html" class="">PYQ & Quiz</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="btn-icon" title="Toggle Dark/Light Mode" aria-label="Toggle Theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+<section class="hero" style="grid-template-columns:1fr">
+  <div>
+    <span class="hero-tag">Unit IV &bull; 08 Hours &bull; PYQ Q3 OR (Predictive Analytics) &amp; Q4d (Future AI)</span>
+    <h1>AI, Machine Learning &amp; Financial Analytics</h1>
+    <p>Predictive stock models, microsecond High-Frequency Trading (HFT), automated credit scoring, NLP sentiment engines, and 3 end-to-end ML project blueprints.</p>
+    <div class="pill-row">
+      <span class="pill">Predictive Stock Analytics</span>
+      <span class="pill">Algo &amp; HFT Trading</span>
+      <span class="pill">Credit Risk ML</span>
+      <span class="pill">NLP Sentiment &amp; Robo-Advisors</span>
+      <span class="pill">3 Hands-On Projects</span>
+    </div>
+  </div>
+</section>
+
+<!-- 1. Algorithmic & HFT Motion Pipeline -->
+<div class="section-head">
+  <h2>1. Predictive Analytics, Algo &amp; High-Frequency Trading (HFT) <span class="section-badge">PYQ Q1(v) + Q3 OR</span></h2>
+</div>
+
+<div class="diagram-box">
+  <div class="swipe-hint">↔ Swipe diagram to view full flow</div>
+  <svg class="motion-svg wide-svg" viewBox="0 0 920 190" xmlns="http://www.w3.org/2000/svg">
+    <path d="M175,95 L250,95" stroke="#f59e0b" stroke-width="3" class="flow-line"/>
+    <path d="M415,95 L490,95" stroke="#2563eb" stroke-width="3" class="flow-line"/>
+    <path d="M655,95 L730,95" stroke="#10b981" stroke-width="3" class="flow-line"/>
+    <circle r="5" fill="#f59e0b"><animateMotion dur="1.1s" repeatCount="indefinite" path="M175,95 L730,95"/></circle>
+
+    <rect x="20" y="48" width="155" height="94" rx="12" fill="var(--svg-node)" stroke="#f59e0b" stroke-width="2"/>
+    <text x="97" y="78" text-anchor="middle" fill="var(--text)" font-size="11.5" font-weight="800">1. Market Feeds</text>
+    <text x="97" y="98" text-anchor="middle" fill="var(--text-muted)" font-size="10">NSE/BSE Tick Data</text>
+    <text x="97" y="115" text-anchor="middle" fill="var(--text-muted)" font-size="10">Order Book + News</text>
+
+    <rect x="250" y="48" width="165" height="94" rx="12" fill="var(--svg-node)" stroke="#2563eb" stroke-width="2"/>
+    <text x="332" y="78" text-anchor="middle" fill="var(--text)" font-size="11.5" font-weight="800">2. Predictive Model</text>
+    <text x="332" y="98" text-anchor="middle" fill="var(--text-muted)" font-size="10">ARIMA / LSTM / XGBoost</text>
+    <text x="332" y="115" text-anchor="middle" fill="var(--text-muted)" font-size="10">Buy / Sell Alpha Signal</text>
+
+    <rect x="490" y="48" width="165" height="94" rx="12" fill="#2563eb"/>
+    <text x="572" y="78" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="800">3. Risk &amp; Sizing</text>
+    <text x="572" y="98" text-anchor="middle" fill="#dbeafe" font-size="10">Stop-Loss &amp; VaR Check</text>
+    <text x="572" y="115" text-anchor="middle" fill="#dbeafe" font-size="10">Latency &lt; 1 ms (HFT)</text>
+
+    <rect x="730" y="48" width="170" height="94" rx="12" fill="var(--svg-node)" stroke="#10b981" stroke-width="2"/>
+    <text x="815" y="78" text-anchor="middle" fill="var(--text)" font-size="11.5" font-weight="800">4. Order Execution</text>
+    <text x="815" y="98" text-anchor="middle" fill="var(--text-muted)" font-size="10">Market Making &amp; Arbitrage</text>
+    <text x="815" y="115" text-anchor="middle" fill="var(--text-muted)" font-size="10">Zero Human Emotion</text>
+  </svg>
+  <div class="diagram-caption">HFT is a specialized subset of Algorithmic Trading executing thousands of orders/sec via ultra-low-latency servers.</div>
+</div>
+
+<!-- 2. Data Analytics, Sentiment & Credit Risk -->
+<div class="section-head">
+  <h2>2. Financial Data Pipeline, Sentiment Analysis &amp; Credit Risk</h2>
+</div>
+
+<div class="grid-3">
+  <div class="card">
+    <h3>Financial Data Pipeline</h3>
+    <ul class="compact-list">
+      <li><strong>Sourcing:</strong> Yahoo Finance, NSE APIs, SEC/SEBI filings, credit bureaus.</li>
+      <li><strong>Cleaning:</strong> Handle missing ticks, stock splits, outliers, timestamp alignment.</li>
+      <li><strong>Processing:</strong> Technical indicators (RSI, MACD, Moving Averages) &amp; scaling.</li>
+      <li><strong>Visualization:</strong> Candlestick charts, correlation heatmaps, PowerBI/Plotly dashboards.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Sentiment &amp; AI Portfolios</h3>
+    <ul class="compact-list">
+      <li><strong>Sentiment Analysis:</strong> NLP / <strong>FinBERT</strong> scans earnings calls, X/Twitter, and financial news to score Bullish (+1) vs Bearish (-1) mood.</li>
+      <li><strong>Robo-Advisors:</strong> Automate asset allocation using Modern Portfolio Theory + ML rebalancing (low-fee wealth management).</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>AI Credit Risk &amp; Lending</h3>
+    <ul class="compact-list">
+      <li><strong>Inputs:</strong> CIBIL score + <em>alternative data</em> (UPI cashflows, utility bills, GST returns).</li>
+      <li><strong>Automated Decision:</strong> Predicts Probability of Default (PD) in seconds &rarr; Auto-Approve / Manual Review / Reject.</li>
+      <li><strong>Explainability:</strong> SHAP / LIME values ensure fair, regulator-compliant lending.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 3. Interactive 3 Hands-On Project Blueprints -->
+<div class="section-head">
+  <h2>3. Practical ML Project Blueprints <span class="section-badge">Click to Switch Architecture</span></h2>
+</div>
+
+<div class="card" data-tab-group>
+  <div class="tab-bar">
+    <button class="tab-btn active" data-tab="p-stock">Project 1: Stock Price Prediction</button>
+    <button class="tab-btn" data-tab="p-fraud">Project 2: Fraud Detection</button>
+    <button class="tab-btn" data-tab="p-credit">Project 3: Credit Score Prediction</button>
+  </div>
+
+  <div class="tab-panel active" data-panel="p-stock">
+    <div class="grid-2">
+      <div>
+        <h3>Stock Price Prediction Model</h3>
+        <ul class="compact-list">
+          <li><strong>Problem Type:</strong> Time-Series Regression.</li>
+          <li><strong>Features:</strong> Open, High, Low, Close, Volume (OHLCV), 20/50-day SMA, RSI, News Sentiment Score.</li>
+          <li><strong>Algorithms:</strong> <strong>LSTM</strong> (Deep Learning for sequences), <strong>ARIMA/Prophet</strong>, XGBoost.</li>
+          <li><strong>Metrics:</strong> RMSE, MAE, Directional Accuracy (%).</li>
+        </ul>
+      </div>
+      <div class="diagram-box" style="margin:0">
+        <svg class="motion-svg" viewBox="0 0 420 130">
+          <path d="M90,65 L145,65 M245,65 L300,65" stroke="#2563eb" stroke-width="2.5" class="flow-line"/>
+          <rect x="10" y="38" width="80" height="54" rx="10" fill="var(--svg-node)" stroke="#2563eb" stroke-width="2"/>
+          <text x="50" y="62" text-anchor="middle" fill="var(--text)" font-size="10.5" font-weight="800">OHLCV +</text>
+          <text x="50" y="77" text-anchor="middle" fill="var(--text-muted)" font-size="9.5">Indicators</text>
+          <rect x="145" y="34" width="100" height="62" rx="12" fill="#2563eb"/>
+          <text x="195" y="62" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">LSTM / ARIMA</text>
+          <text x="195" y="78" text-anchor="middle" fill="#dbeafe" font-size="9.5">Time-Window 60d</text>
+          <rect x="300" y="38" width="110" height="54" rx="10" fill="var(--svg-node)" stroke="#10b981" stroke-width="2"/>
+          <text x="355" y="62" text-anchor="middle" fill="var(--text)" font-size="10.5" font-weight="800">Next-Day Price</text>
+          <text x="355" y="77" text-anchor="middle" fill="var(--text-muted)" font-size="9.5">RMSE Evaluation</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-panel" data-panel="p-fraud">
+    <div class="grid-2">
+      <div>
+        <h3>Real-Time Fraud Detection System</h3>
+        <ul class="compact-list">
+          <li><strong>Problem Type:</strong> Imbalanced Binary Classification / Anomaly Detection (&lt;0.2% fraud).</li>
+          <li><strong>Key Technique:</strong> Handle class imbalance with <strong>SMOTE</strong> or class weights.</li>
+          <li><strong>Algorithms:</strong> <strong>Isolation Forest</strong>, <strong>Autoencoders</strong>, <strong>XGBoost / Random Forest</strong>.</li>
+          <li><strong>Metrics:</strong> Precision-Recall AUC, F1-Score, Recall (never use raw Accuracy!).</li>
+        </ul>
+      </div>
+      <div class="diagram-box" style="margin:0">
+        <svg class="motion-svg" viewBox="0 0 420 130">
+          <path d="M90,65 L145,65 M250,65 L305,65" stroke="#f43f5e" stroke-width="2.5" class="flow-line"/>
+          <rect x="10" y="38" width="80" height="54" rx="10" fill="var(--svg-node)" stroke="#f43f5e" stroke-width="2"/>
+          <text x="50" y="62" text-anchor="middle" fill="var(--text)" font-size="10.5" font-weight="800">Live Txn</text>
+          <text x="50" y="77" text-anchor="middle" fill="var(--text-muted)" font-size="9.5">Amt, Geo, Time</text>
+          <rect x="145" y="34" width="105" height="62" rx="12" fill="#f43f5e"/>
+          <text x="197" y="62" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">XGBoost /</text>
+          <text x="197" y="78" text-anchor="middle" fill="#ffe4e6" font-size="9.5">Isolation Forest</text>
+          <rect x="305" y="38" width="105" height="54" rx="10" fill="var(--svg-node)" stroke="#f59e0b" stroke-width="2"/>
+          <text x="357" y="62" text-anchor="middle" fill="var(--text)" font-size="10.5" font-weight="800">Risk Score</text>
+          <text x="357" y="77" text-anchor="middle" fill="var(--text-muted)" font-size="9.5">Block / OTP Alert</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-panel" data-panel="p-credit">
+    <div class="grid-2">
+      <div>
+        <h3>Credit Score Prediction Model</h3>
+        <ul class="compact-list">
+          <li><strong>Problem Type:</strong> Multi-Class Classification (Poor / Standard / Good) or Regression.</li>
+          <li><strong>Features:</strong> Debt-to-Income (DTI), Payment History, Credit Utilization %, Income Stability.</li>
+          <li><strong>Algorithms:</strong> <strong>Logistic Regression</strong> (interpretable baseline), <strong>Random Forest</strong>, LightGBM + <strong>SHAP</strong>.</li>
+          <li><strong>Metrics:</strong> ROC-AUC, KS Statistic, Gini Coefficient.</li>
+        </ul>
+      </div>
+      <div class="diagram-box" style="margin:0">
+        <svg class="motion-svg" viewBox="0 0 420 130">
+          <path d="M95,65 L150,65 M255,65 L305,65" stroke="#10b981" stroke-width="2.5" class="flow-line"/>
+          <rect x="10" y="38" width="85" height="54" rx="10" fill="var(--svg-node)" stroke="#10b981" stroke-width="2"/>
+          <text x="52" y="62" text-anchor="middle" fill="var(--text)" font-size="10.5" font-weight="800">Applicant</text>
+          <text x="52" y="77" text-anchor="middle" fill="var(--text-muted)" font-size="9.5">DTI, Income, UPI</text>
+          <rect x="150" y="34" width="105" height="62" rx="12" fill="#10b981"/>
+          <text x="202" y="62" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">LightGBM +</text>
+          <text x="202" y="78" text-anchor="middle" fill="#d1fae5" font-size="9.5">SHAP Explain</text>
+          <rect x="305" y="38" width="105" height="54" rx="10" fill="var(--svg-node)" stroke="#2563eb" stroke-width="2"/>
+          <text x="357" y="62" text-anchor="middle" fill="var(--text)" font-size="10.5" font-weight="800">Credit Band</text>
+          <text x="357" y="77" text-anchor="middle" fill="var(--text-muted)" font-size="9.5">300–900 Score</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="page-nav">
+  <a href="unit3.html" class="btn-outline">&larr; Unit III</a>
+  <a href="pyq.html" class="btn-primary">Next: SPPU PYQ &amp; Quiz Arena &rarr;</a>
+</div>
+
+  </main>
+
+  <footer>
+    OEL-220B-AID / OE-202-DF: Digital Finance &bull; SPPU Second Year (2024 Pattern, NEP) &bull; Visual Study Hub
+  </footer>
+  <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+    <a href="index.html" class=""><span class="nav-ico">🏠</span><span>Home</span></a>
+    <a href="unit1.html" class=""><span class="nav-ico">📊</span><span>Unit 1</span></a>
+    <a href="unit2.html" class=""><span class="nav-ico">💳</span><span>Unit 2</span></a>
+    <a href="unit3.html" class=""><span class="nav-ico">⛓️</span><span>Unit 3</span></a>
+    <a href="unit4.html" class="active"><span class="nav-ico">🤖</span><span>Unit 4</span></a>
+    <a href="pyq.html" class=""><span class="nav-ico">📝</span><span>PYQ</span></a>
+  </nav>
+  <script src="assets/app.js"></script>
+</body>
+</html>
